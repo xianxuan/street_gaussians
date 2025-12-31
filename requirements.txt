@@ -1,0 +1,33 @@
+pyyaml
+tqdm
+opencv-python
+imgaug
+lpips
+plyfile
+tensorboard
+sympy
+numpy==1.23.5
+pillow
+matplotlib
+bidict
+ipdb
+imageio
+imageio-ffmpeg
+open3d
+timm
+torchmetrics
+kornia
+roma
+imgviz
+protobuf==3.19
+termcolor
+segment_anything
+diffrp-nvdiffrast
+scikit-learn
+
+# pip install ./submodules/diff-gaussian-rasterization --no-build-isolation
+# pip install ./submodules/simple-knn --no-build-isolation
+# pip install ./submodules/simple-waymo-open-dataset-reader --no-build-isolation
+
+# conda config --add channels conda-forge
+# conda install colmap==3.10
